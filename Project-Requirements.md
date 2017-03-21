@@ -11,6 +11,9 @@ The project allows users to search funny tweets meeting a specific criteria with
 2. Searching Funny Tweets
    1. Any user shall be able to search funny tweets containing a keyword.
    2. Any user shall be able to advanced search funny tweets. In advanced search, user shall be able to get tweets by keyword, hashtag, user, result type (popular, recent or mixed), language and location. 
+   3. Authenticated user shall be able to search funny tweets from their saved filters (specified in Req 3.)
+3. Displaying most popular users and countries
+   1. Any user shall be able to see top 3 users and top 3 countries in the result set of the specific search. 
 3. Saving Tweet Filters 
    1. Authenticated user shall be able to save search filter. This filter shall be saved to the system.
    2. Authenticated user shall be able to edit these search filters. 
@@ -19,7 +22,7 @@ The project allows users to search funny tweets meeting a specific criteria with
    1. Authenticated user shall be able to like and save any tweet that is a result of a search.
    2. Authenticated user shall be able to unlike these tweets.
    3. Authenticated user shall be able to view liked tweets.
-5. 
+
 
 ## Nonfunctional Requirements
 1. Twitter API will be used.
