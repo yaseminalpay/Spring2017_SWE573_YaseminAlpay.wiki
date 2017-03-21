@@ -5,6 +5,7 @@ The project allows users to search funny tweets meeting a specific criteria with
 
 1. User Account Operations
    1. Not registered user shall be able to register to the system by specifying user name, e-mail and password.
+   1. Not registered user shall be able to register to the system with an existing Twitter account.
    1. Registered user shall be able to sign in to the system using e-mail and password or existing Twitter account.
    2. Authenticated user shall be able to sign out of the system.
    3. Registered user shall be able to recover the password by entering e-mail information. This e-mail shall be used to request a recover link.
