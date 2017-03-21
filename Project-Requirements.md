@@ -1,5 +1,5 @@
 ## General Description
-The system will show users funny posts (images or tweets). 
+The project allows users to search funny tweets meeting a specific criteria with search filters and saving, re-executing these filters. Also users can save liked tweets and follow them on their portfolio page. 
 
 ## Functional Requirements
 
