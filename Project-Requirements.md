@@ -2,16 +2,25 @@
 The system will show users funny posts (images or tweets). 
 
 ## Functional Requirements
-1. User must sign in/out to the system.
-  1. User shall be able to sign in to the system using e-mail and password that were specified during their registration.
-  2. User shall be able to sign out of the system.
-  3. User shall be able to recover the password by entering e-mail information. This e-mail shall be used to request a recover link.
-2. User shall see posts with hashtags related with "funny".
-3. User can search text in these funny posts.
-4. User shall filter funny posts with respect to result type. This result type can be either mixed, recent or popular.
-5. The system shall keep a record of the user's query history.
 
+1. User Account Operations
+   1. User shall be able to register to the system by specifying user name, e-mail and password.
+   1. User shall be able to sign in to the system using e-mail and password or existing Twitter account.
+   2. User shall be able to sign out of the system.
+   3. User shall be able to recover the password by entering e-mail information. This e-mail shall be used to request a recover link.
+2. Searching Funny Tweets
+   1. User shall be able to search funny tweets containing a keyword.
+   2. User shall be able to advanced search funny tweets. In advanced search, user shall be able to get tweets by keyword, hashtag, user, result type (popular, recent or mixed), language and location. 
+3. Saving Tweet Filters 
+   1. User shall be able to save search filter. This filter shall be saved to the system.
+   2. User shall be able to edit these search filters. 
+   3. User shall be able to execute these filters. 
+4. Saving Liked Tweeets
+   1. User shall be able to like and save any tweet that is a result of a search.
+   2. User shall be able to unlike these tweets.
+   3. User shall be able to view liked tweets.
 
 ## Nonfunctional Requirements
 1. Twitter API will be used.
-2. The system will be developed using Java.
+2. Sentiment analysis tools will be used to detect the sentiment of "funny".
+3. System shall be platform independent, meaning it should work in any OS. 
