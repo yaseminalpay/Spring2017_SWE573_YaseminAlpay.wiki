@@ -26,12 +26,12 @@
 ### IDE
 * Eclipse (Spring Tool Suite (STS))
 
-###Project Plan
+### Project Plan
 [GanttPro](https://ganttpro.com/)
 
-##Project Management
+### Project Management
 [ZenHub for GitHub](https://www.zenhub.com/)
 
-##Time Management
+### Time Management
 [Harvest](https://www.getharvest.com/)
 
