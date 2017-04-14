@@ -5,3 +5,4 @@
   * [Mockups](Mockups)
 * [Technologies](Technologies)
 * [Milestone Reports](Milestone-Reports)
+  * [Design is Ready](MR1-Design-is-Ready)
