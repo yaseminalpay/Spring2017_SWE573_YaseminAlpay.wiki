@@ -13,5 +13,5 @@ Sequence diagram is not finished.
 ### Can close the milestone?
 Yes, because able to start implementation.
 
-### Lessons learned / Future insight:
+### Lessons learned / Future insight
 Design could be more complicated and detailed, this can cause problems in the future. 
