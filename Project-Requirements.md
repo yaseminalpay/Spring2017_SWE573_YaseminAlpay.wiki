@@ -20,7 +20,8 @@ The project allows users to search funny tweets meeting a specific criteria with
 3. Saving Search Queries
    1. Authenticated user shall be able to save search queries. This filter shall be saved to the system.
    2. Authenticated user shall be able to edit these search queries. 
-   3. Authenticated user shall be able to execute these queries. 
+   3. Authenticated user shall be able to delete saved queries.
+   4. Authenticated user shall be able to execute these queries. 
 4. Saving Liked Tweeets
    1. Authenticated user shall be able to like and save any tweet that is a result of a search.
    2. Authenticated user shall be able to unlike these tweets.
