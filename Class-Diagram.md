@@ -1,0 +1,1 @@
+![class-diagram](https://github.com/yaseminalpay/Spring2017_SWE573_YaseminAlpay/blob/master/design/diagrams/diag-class.png)
