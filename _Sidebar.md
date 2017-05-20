@@ -3,6 +3,8 @@
 * [Project Plan](Project-Plan)
 * [Design](Design)
   * [Mockups](Mockups)
+  * [Class Diagram](https://github.com/yaseminalpay/Spring2017_SWE573_YaseminAlpay/wiki/Class-Diagram)
+  * [Sequence Diagrams](https://github.com/yaseminalpay/Spring2017_SWE573_YaseminAlpay/wiki/Sequence-Diagrams)
 * [Technologies](Technologies)
 * [Milestone Reports](Milestone-Reports)
   * [Design is Ready](MR1-Design-is-Ready)
