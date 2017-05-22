@@ -1,5 +1,6 @@
 * [Home](https://github.com/yaseminalpay/Spring2017_SWE573_YaseminAlpay/wiki)
 * [Project Requirements](Project-Requirements)
+* [System Test Specification](https://github.com/yaseminalpay/Spring2017_SWE573_YaseminAlpay/wiki/System-Test-Specification)
 * [Project Plan](Project-Plan)
 * [Design](Design)
   * [Mockups](Mockups)
